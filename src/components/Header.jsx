@@ -42,8 +42,7 @@ export default function Header() {
               <img className="brand__wordmark" src="/brand/3a-lazer-wordmark.png" alt="3A Lazer" />
               <span className="brand__sub">
                 <img className="brand__elartek" src="/assets/logo.png" alt="Elartek" />
-                <span className="brand__divider" aria-hidden="true" />
-                <span className="brand__affiliation">İŞTİRAKİDİR</span>
+                <span className="brand__affiliation">İştirakidir</span>
               </span>
             </span>
           </Link>

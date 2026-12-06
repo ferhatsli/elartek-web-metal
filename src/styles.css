@@ -231,8 +231,8 @@ button {
 }
 
 .brand__icon {
-  width: 50px;
-  height: 50px;
+  width: 48px;
+  height: 48px;
   flex: 0 0 auto;
   object-fit: contain;
 }
@@ -245,7 +245,7 @@ button {
 }
 
 .brand__wordmark {
-  height: 21px;
+  height: 18px;
   width: auto;
   object-fit: contain;
 }
@@ -253,27 +253,19 @@ button {
 .brand__sub {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding-top: 2px;
+  gap: 6px;
 }
 
 .brand__elartek {
-  height: 18px;
+  height: 22px;
   width: auto;
   object-fit: contain;
 }
 
-.brand__divider {
-  width: 1px;
-  height: 13px;
-  flex: 0 0 auto;
-  background: rgba(14, 49, 103, 0.28);
-}
-
 .brand__affiliation {
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--primary);
   line-height: 1;
   white-space: nowrap;
@@ -664,10 +656,10 @@ button {
 }
 
 .footer-brand__affiliation {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.09em;
-  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.9);
   line-height: 1;
   white-space: nowrap;
 }
@@ -1154,20 +1146,20 @@ button {
   }
 
   .brand__icon {
-    width: 45px;
-    height: 45px;
+    width: 44px;
+    height: 44px;
   }
 
   .brand__wordmark {
-    height: 19px;
-  }
-
-  .brand__elartek {
     height: 16px;
   }
 
+  .brand__elartek {
+    height: 19px;
+  }
+
   .brand__affiliation {
-    font-size: 9.5px;
+    font-size: 11.5px;
   }
 
   .service-layout {
@@ -1194,12 +1186,12 @@ button {
   }
 
   .brand__icon {
-    width: 45px;
-    height: 45px;
+    width: 44px;
+    height: 44px;
   }
 
   .brand__wordmark {
-    height: 19px;
+    height: 16px;
   }
 
   .hero {
@@ -1325,8 +1317,8 @@ button {
   }
 
   .brand__icon {
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
   }
 
   .brand__stack {
@@ -1334,7 +1326,7 @@ button {
   }
 
   .brand__wordmark {
-    height: 16px;
+    height: 14px;
   }
 
   .brand__sub {
@@ -1342,16 +1334,11 @@ button {
   }
 
   .brand__elartek {
-    height: 14px;
-  }
-
-  .brand__divider {
-    height: 11px;
+    height: 16px;
   }
 
   .brand__affiliation {
-    font-size: 8.5px;
-    letter-spacing: 0.06em;
+    font-size: 10.5px;
   }
 
   .hero {

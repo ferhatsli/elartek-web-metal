@@ -21,8 +21,7 @@ export default function Footer() {
             aria-label="Elartek İştirakidir - elartek.com"
           >
             <img className="footer-brand__logo" src="/brand/elartek-logo-white.png" alt="Elartek" />
-            <span className="footer-brand__divider" aria-hidden="true" />
-            <span className="footer-brand__affiliation">İŞTİRAKİDİR</span>
+            <span className="footer-brand__affiliation">İştirakidir</span>
           </a>
         </div>
 
