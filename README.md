@@ -39,9 +39,21 @@ npm run build
 npm run preview
 ```
 
-Derleme çıktısı `dist/` klasörüne yazılır. `BrowserRouter` kullanıldığı için siteyi bir
-sunucuya yüklerken tüm istekleri `index.html` dosyasına yönlendiren bir rewrite/fallback
-kuralı eklenmelidir.
+Derleme çıktısı `dist/` klasörüne yazılır.
+
+## Yayın (Cloudflare Pages)
+
+Site Cloudflare Pages üzerinde `https://elartekmetal.com` adresinde yayınlanır.
+
+- Build komutu: `npm run build`
+- Çıktı klasörü: `dist`
+- Node sürümü: `.node-version` dosyasından okunur (22)
+
+Projede `404.html` olmadığı için Cloudflare Pages tüm bilinmeyen yolları `index.html`
+dosyasına yönlendirir (SPA modu); ayrıca rewrite kuralı gerekmez.
+
+Cloudflare Pages tek dosya için 25 MiB sınırı uygular. `public/` altına eklenen video ve
+görseller bu sınırın altında tutulmalıdır (videolar 1920 px genişlik, H.264, `faststart`).
 
 ## Not
 

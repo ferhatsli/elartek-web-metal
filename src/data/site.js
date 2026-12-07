@@ -10,7 +10,7 @@ export const company = {
   emailHref: 'mailto:metal@elartek.com',
   address: 'Akçaburgaz Mah. Ahmet Yesevi Cad. No:35 D:22 Esenyurt İstanbul',
   addressLines: ['Akçaburgaz Mah. Ahmet Yesevi Cad. No:35 D:22', 'Esenyurt / İstanbul'],
-  website: 'www.3alazer.com',
+  website: 'www.elartekmetal.com',
 }
 
 export const navLinks = [

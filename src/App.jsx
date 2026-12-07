@@ -9,7 +9,7 @@ import MachinePark from './pages/MachinePark'
 import ServicePage from './pages/ServicePage'
 import { servicePages } from './data/site'
 
-const SITE_URL = 'https://www.3alazer.com'
+const SITE_URL = 'https://elartekmetal.com'
 
 const pageMeta = {
   '/': {

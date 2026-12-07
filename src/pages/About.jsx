@@ -9,7 +9,7 @@ export default function About() {
       <section className="about-content" id="hakkimizda-icerik">
         <div className="container about-grid">
           <div className="about-text">
-            <span className="eyebrow">www.3alazer.com</span>
+            <span className="eyebrow">www.elartekmetal.com</span>
             <h2>Firmamız Hakkında</h2>
             {aboutParagraphs.map((paragraph, index) => (
               <p key={index}>
