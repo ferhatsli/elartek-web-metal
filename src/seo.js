@@ -70,7 +70,13 @@ export const notFoundMeta = {
   noindex: true,
 }
 
-export function getPageMeta(pathname) {
+// "/iletisim/" and "/iletisim" are the same page (old WordPress links end with a slash).
+export function normalizePath(pathname) {
+  return pathname.length > 1 ? pathname.replace(/\/+$/, '') || '/' : pathname
+}
+
+export function getPageMeta(rawPathname) {
+  const pathname = normalizePath(rawPathname)
   const meta = pageMeta[pathname]
   if (!meta) return { ...notFoundMeta, canonical: null }
   return { ...meta, canonical: `${SITE_URL}${pathname}` }

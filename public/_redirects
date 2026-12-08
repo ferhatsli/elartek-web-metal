@@ -1,0 +1,18 @@
+# Eski 3alazer.com (WordPress) adresleri sonda "/" ile bitiyordu; 3alazer.com yolu koruyarak buraya yönlendiriyor.
+/iletisim/            /iletisim            301
+/hakkimizda/          /hakkimizda          301
+/lazer-kesim/         /lazer-kesim         301
+/sac-kesim-bukum/     /sac-kesim-bukum     301
+/kaynak/              /kaynak              301
+/giyotin/             /giyotin             301
+/makina-parkurumuz/   /makina-parkurumuz   301
+
+# Yeniden adlandırılan görseller
+/assets/images/lazer.jpg                    /assets/images/lazer-kesim.jpg                 301
+/assets/images/sac.jpg                      /assets/images/sac-kesim-bukum.jpg             301
+/assets/images/kayna.jpg                    /assets/images/kaynak-isleri.jpg               301
+/assets/images/1-5.jpg                      /assets/images/giyotin-kesim.jpg               301
+/assets/images/bescutter.jpg                /assets/images/fiber-lazer-kesim-makinesi.jpg  301
+/assets/images/slider-3a-metal.jpg          /assets/images/hero-welding.jpg                301
+/assets/images/slider-3a-metal-1.jpg        /assets/images/hero-bending.jpg                301
+/assets/images/slider-3a-metal-poster.jpg   /assets/images/hero-laser-poster.jpg           301
