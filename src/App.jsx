@@ -25,7 +25,7 @@ const pageMeta = {
   '/iletisim': {
     title: 'İletişim – Elartek Metal',
     description:
-      'Elartek Metal iletişim bilgileri: 0531 940 60 65, metal@elartek.com, Akçaburgaz Mah. Esenyurt / İstanbul adres ve harita konumu.',
+      'Elartek Metal iletişim bilgileri: 0532 300 34 22, metal@elartek.com, Akçaburgaz Mah. Esenyurt / İstanbul adres ve harita konumu.',
   },
   '/makina-parkurumuz': {
     title: 'Makina Parkurumuz – Elartek Metal',
