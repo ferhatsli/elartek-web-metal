@@ -3,8 +3,12 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { company, navLinks } from '../data/site'
 import Icon from './Icon'
 
+// The rename notice runs for one month after launch (2026-12-08) and hides itself afterwards.
+const REBRAND_NOTICE_END = new Date('2027-01-09T00:00:00+03:00')
+
 export default function Header() {
   const [open, setOpen] = useState(false)
+  const showRebrandNotice = Date.now() < REBRAND_NOTICE_END.getTime()
   const { pathname } = useLocation()
 
   useEffect(() => {
@@ -18,6 +22,18 @@ export default function Header() {
 
   return (
     <>
+      {showRebrandNotice && (
+        <div className="rebrand-notice" role="note">
+          <div className="container rebrand-notice__inner">
+            <Icon name="info" size={16} />
+            <p>
+              <strong>3A Lazer</strong> bundan böyle <strong>Elartek Metal</strong> adıyla hizmet vermeye devam
+              ediyor.
+            </p>
+          </div>
+        </div>
+      )}
+
       <div className="topbar">
         <div className="container topbar__inner">
           <div className="topbar__contacts">
@@ -36,15 +52,9 @@ export default function Header() {
 
       <header className="site-header">
         <div className="container site-header__inner">
-          <Link to="/" className="brand" aria-label="3A Lazer - Elartek İştirakidir - Anasayfa">
-            <img className="brand__icon" src="/brand/3a-lazer-icon.png" alt="" />
-            <span className="brand__stack">
-              <img className="brand__wordmark" src="/brand/3a-lazer-wordmark.png" alt="3A Lazer" />
-              <span className="brand__sub">
-                <img className="brand__elartek" src="/assets/logo.png" alt="Elartek" />
-                <span className="brand__affiliation">İştirakidir</span>
-              </span>
-            </span>
+          <Link to="/" className="brand" aria-label="Elartek Metal - Anasayfa">
+            <img className="brand__elartek" src="/assets/logo.png" alt="Elartek" />
+            <span className="brand__metal">Metal</span>
           </Link>
 
           <nav className="main-nav" aria-label="Ana menü">

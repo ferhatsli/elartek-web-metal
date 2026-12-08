@@ -1,6 +1,6 @@
 export const company = {
-  name: '3A Lazer',
-  fullName: '3A Lazer Metal',
+  name: 'Elartek Metal',
+  fullName: 'Elartek Metal',
   tagline: 'Lazer Kesim & Abkant Büküm',
   phone: '0531 940 60 65',
   phoneHref: 'tel:+905319406065',

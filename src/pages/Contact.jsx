@@ -74,7 +74,7 @@ export default function Contact() {
             <h2>Adresimiz</h2>
             <div className="contact-map__frame">
               <iframe
-                title="3A Lazer Metal konumu"
+                title="Elartek Metal konumu"
                 src={`https://maps.google.com/maps?q=${mapQuery}&t=m&z=12&output=embed&iwloc=near`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

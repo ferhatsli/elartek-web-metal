@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-main">
         <div className="footer-col footer-col--about">
-          <h2>3A Lazer Hakkında</h2>
+          <h2>Elartek Metal Hakkında</h2>
           <p>
             Firmamız, lazer kesim ve abkant büküm alanında yüksek hassasiyet ve kaliteyi ön planda tutarak,
             müşterilerine en iyi çözümleri sunmayı hedeflemektedir. Uzman ekibimiz ve modern teknolojik
@@ -18,10 +18,10 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             className="footer-brand"
-            aria-label="Elartek İştirakidir - elartek.com"
+            aria-label="Elartek Metal - elartek.com"
           >
             <img className="footer-brand__logo" src="/brand/elartek-logo-white.png" alt="Elartek" />
-            <span className="footer-brand__affiliation">İştirakidir</span>
+            <span className="footer-brand__metal">Metal</span>
           </a>
         </div>
 
@@ -67,7 +67,7 @@ export default function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>Copyright © {new Date().getFullYear()} 3A Lazer Metal. Tüm Hakları Saklıdır.</p>
+        <p>Copyright © {new Date().getFullYear()} Elartek Metal. Tüm Hakları Saklıdır.</p>
       </div>
     </footer>
   )

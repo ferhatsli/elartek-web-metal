@@ -160,6 +160,37 @@ button {
 }
 
 /* ------------------------------- Top bar ------------------------------- */
+.rebrand-notice {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.rebrand-notice__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 38px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  text-align: center;
+}
+
+.rebrand-notice__inner svg {
+  flex: 0 0 auto;
+}
+
+.rebrand-notice p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.rebrand-notice strong {
+  font-weight: 800;
+}
+
 .topbar {
   background: var(--primary-dark);
   color: var(--white);
@@ -230,45 +261,21 @@ button {
   opacity: 0.92;
 }
 
-.brand__icon {
-  width: 48px;
-  height: 48px;
-  flex: 0 0 auto;
-  object-fit: contain;
-}
-
-.brand__stack {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 5px;
-}
-
-.brand__wordmark {
-  height: 18px;
-  width: auto;
-  object-fit: contain;
-}
-
-.brand__sub {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
 .brand__elartek {
-  height: 22px;
+  height: 34px;
   width: auto;
   object-fit: contain;
 }
 
-.brand__affiliation {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
+.brand__metal {
+  padding-left: 11px;
+  border-left: 2px solid var(--accent);
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
   color: var(--primary);
   line-height: 1;
-  white-space: nowrap;
 }
 
 .main-nav {
@@ -385,6 +392,29 @@ button {
 .hero__slide.is-active {
   opacity: 1;
   z-index: 1;
+}
+
+.hero__slide:not(.is-active) {
+  pointer-events: none;
+}
+
+.hero__cta {
+  position: absolute;
+  z-index: 2;
+  border-radius: 2px;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.hero__cta:hover {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.hero__cta:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .hero__media {
@@ -648,20 +678,15 @@ button {
   object-fit: contain;
 }
 
-.footer-brand__divider {
-  width: 1px;
-  height: 15px;
-  flex: 0 0 auto;
-  background: rgba(255, 255, 255, 0.28);
-}
-
-.footer-brand__affiliation {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  color: rgba(255, 255, 255, 0.9);
+.footer-brand__metal {
+  padding-left: 9px;
+  border-left: 2px solid var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--white);
   line-height: 1;
-  white-space: nowrap;
 }
 
 .footer-col ul {
@@ -1145,21 +1170,12 @@ button {
     gap: 9px;
   }
 
-  .brand__icon {
-    width: 44px;
-    height: 44px;
-  }
-
-  .brand__wordmark {
-    height: 16px;
-  }
-
   .brand__elartek {
-    height: 19px;
+    height: 30px;
   }
 
-  .brand__affiliation {
-    font-size: 11.5px;
+  .brand__metal {
+    font-size: 19px;
   }
 
   .service-layout {
@@ -1183,15 +1199,6 @@ button {
 
   .site-header__inner {
     min-height: 76px;
-  }
-
-  .brand__icon {
-    width: 44px;
-    height: 44px;
-  }
-
-  .brand__wordmark {
-    height: 16px;
   }
 
   .hero {
@@ -1316,29 +1323,17 @@ button {
     gap: 8px;
   }
 
-  .brand__icon {
-    width: 38px;
-    height: 38px;
-  }
-
-  .brand__stack {
-    gap: 4px;
-  }
-
-  .brand__wordmark {
-    height: 14px;
-  }
-
-  .brand__sub {
-    gap: 5px;
-  }
-
   .brand__elartek {
-    height: 16px;
+    height: 26px;
   }
 
-  .brand__affiliation {
-    font-size: 10.5px;
+  .brand__metal {
+    padding-left: 9px;
+    font-size: 16px;
+  }
+
+  .rebrand-notice p {
+    font-size: 12.5px;
   }
 
   .hero {

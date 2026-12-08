@@ -1,6 +1,6 @@
-# 3A Lazer Metal – React Web Sitesi
+# Elartek Metal – React Web Sitesi
 
-Bu proje, klasördeki 3A Lazer Metal referans sayfalarının içerik ve tasarımı korunarak
+Bu proje, klasördeki referans sayfaların içerik ve tasarımı korunarak
 **Node.js + React (Vite)** ile yeniden oluşturulmuş halidir. Yalnızca renk paleti ve logo,
 **Elartek (elartek.com)** markasına göre uyarlanmıştır.
 
@@ -57,6 +57,6 @@ görseller bu sınırın altında tutulmalıdır (videolar 1920 px genişlik, H.
 
 ## Not
 
-Tüm metinler, sayfa yapısı ve görseller referans klasördeki 3A Lazer Metal sitesinden
+Tüm metinler, sayfa yapısı ve görseller referans klasördeki eski siteden
 alınmıştır. Referans WordPress dosyaları, proje React uygulamasına dönüştürüldükten sonra
 temizlenmiştir.

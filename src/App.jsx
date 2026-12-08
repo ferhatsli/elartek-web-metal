@@ -13,22 +13,22 @@ const SITE_URL = 'https://elartekmetal.com'
 
 const pageMeta = {
   '/': {
-    title: '3A Lazer Metal – Lazer Kesim, Abkant Büküm',
+    title: 'Elartek Metal – Lazer Kesim, Abkant Büküm',
     description:
-      "3A Lazer Metal – Esenyurt / İstanbul'da yüksek hassasiyetli fiber lazer kesim, CNC abkant büküm, sac kesim, kaynak ve giyotin kesim hizmetleri. Bir Elartek iştirakidir.",
+      "Elartek Metal – Esenyurt / İstanbul'da yüksek hassasiyetli fiber lazer kesim, CNC abkant büküm, sac kesim, kaynak ve giyotin kesim hizmetleri..",
   },
   '/hakkimizda': {
-    title: 'Hakkımızda – 3A Lazer Metal',
+    title: 'Hakkımızda – Elartek Metal',
     description:
-      '3A Lazer Metal hakkında: lazer kesim, abkant büküm, sac işleme ve kaynak alanındaki üretim tesisimiz ve kalite yaklaşımımız.',
+      'Elartek Metal hakkında: lazer kesim, abkant büküm, sac işleme ve kaynak alanındaki üretim tesisimiz ve kalite yaklaşımımız.',
   },
   '/iletisim': {
-    title: 'İletişim – 3A Lazer Metal',
+    title: 'İletişim – Elartek Metal',
     description:
-      '3A Lazer Metal iletişim bilgileri: 0531 940 60 65, metal@elartek.com, Akçaburgaz Mah. Esenyurt / İstanbul adres ve harita konumu.',
+      'Elartek Metal iletişim bilgileri: 0531 940 60 65, metal@elartek.com, Akçaburgaz Mah. Esenyurt / İstanbul adres ve harita konumu.',
   },
   '/makina-parkurumuz': {
-    title: 'Makina Parkurumuz – 3A Lazer Metal',
+    title: 'Makina Parkurumuz – Elartek Metal',
     description:
       '6 kW FLY Lazer kesim, DURMAZLAR abkant büküm, punta, gaz altı ve argon kaynak ile montaj atölyelerimiz.',
   },
@@ -36,7 +36,7 @@ const pageMeta = {
     Object.values(servicePages).map((page) => [
       page.path,
       {
-        title: `${page.heroTitle} – 3A Lazer Metal`,
+        title: `${page.heroTitle} – Elartek Metal`,
         description: page.intro.slice(0, 160),
       },
     ]),
@@ -48,8 +48,8 @@ function PageMeta() {
 
   useEffect(() => {
     const meta = pageMeta[pathname] ?? {
-      title: 'Sayfa Bulunamadı – 3A Lazer Metal',
-      description: 'Aradığınız sayfa bulunamadı. 3A Lazer Metal anasayfasına dönebilirsiniz.',
+      title: 'Sayfa Bulunamadı – Elartek Metal',
+      description: 'Aradığınız sayfa bulunamadı. Elartek Metal anasayfasına dönebilirsiniz.',
     }
 
     document.title = meta.title
