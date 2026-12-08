@@ -13,6 +13,7 @@ export const pageMeta = {
     image: '/assets/images/lazer-kesim.jpg',
   },
   '/lazer-kesim': {
+    serviceType: 'Lazer Kesim',
     title: 'Fiber Lazer Kesim Hizmeti Esenyurt, İstanbul | Elartek Metal',
     description:
       "Esenyurt / İstanbul'da 6 kW fiber lazer ile çelik, paslanmaz ve alüminyumda hassas lazer kesim. Tekil parçadan seri üretime hızlı teslimat için teklif alın.",
@@ -20,6 +21,7 @@ export const pageMeta = {
     breadcrumb: 'Lazer Kesim',
   },
   '/sac-kesim-bukum': {
+    serviceType: 'CNC Sac Kesim ve Abkant Büküm',
     title: 'CNC Sac Kesim ve Abkant Büküm İstanbul | Elartek Metal',
     description:
       "İstanbul Esenyurt'ta CNC sac kesim ve DURMAZLAR abkant büküm. Çelik, paslanmaz ve alüminyum saclarda ölçüye uygun, hassas büküm için hemen teklif alın.",
@@ -27,6 +29,7 @@ export const pageMeta = {
     breadcrumb: 'CNC Sac Kesim ve Büküm',
   },
   '/kaynak': {
+    serviceType: 'Kaynak',
     title: 'MIG, TIG ve Gaz Altı Kaynak Hizmeti İstanbul | Elartek Metal',
     description:
       "Esenyurt / İstanbul'da MIG, TIG, gaz altı, argon ve punta kaynak hizmeti. Çelik, paslanmaz ve alüminyumda teknik resme uygun, dayanıklı kaynak işçiliği.",
@@ -34,6 +37,7 @@ export const pageMeta = {
     breadcrumb: 'Kaynak İşleri',
   },
   '/giyotin': {
+    serviceType: 'Giyotin Kesim',
     title: 'Giyotin Sac Kesim Hizmeti İstanbul | Elartek Metal',
     description:
       "İstanbul Esenyurt'ta giyotin makas ile farklı kalınlık ve ölçülerde düzgün, çapaksız sac kesimi. Seri üretim ve küçük partiler için hızlı teklif alın.",
@@ -41,11 +45,11 @@ export const pageMeta = {
     breadcrumb: 'Giyotin Kesim',
   },
   '/makina-parkurumuz': {
-    title: 'Makina Parkurumuz: Fiber Lazer ve Abkant | Elartek Metal',
+    title: 'Makine Parkurumuz: Fiber Lazer ve Abkant | Elartek Metal',
     description:
       '6 kW FLY fiber lazer ile 30 mm’ye kadar kesim, DURMAZLAR abkant büküm, punta, gaz altı ve argon kaynak ile montaj atölyelerimizi tanıyın. Esenyurt, İstanbul.',
     image: '/assets/images/fiber-lazer-kesim-makinesi.jpg',
-    breadcrumb: 'Makina Parkurumuz',
+    breadcrumb: 'Makine Parkurumuz',
   },
   '/hakkimizda': {
     title: 'Hakkımızda – Esenyurt Metal İşleme Atölyesi | Elartek Metal',

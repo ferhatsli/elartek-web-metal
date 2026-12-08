@@ -20,7 +20,7 @@ Bu proje, klasördeki referans sayfaların içerik ve tasarımı korunarak
 - `/sac-kesim-bukum` – CNC Sac Kesim ve Büküm
 - `/kaynak` – Kaynak İşleri
 - `/giyotin` – Giyotin Kesim
-- `/makina-parkurumuz` – Makina Parkurumuz
+- `/makina-parkurumuz` – Makine Parkurumuz
 - `/iletisim` – İletişim
 
 ## Çalıştırma
@@ -55,6 +55,11 @@ olarak üretir (`dist/index.html`, `dist/lazer-kesim.html` ...). Böylece arama 
 çalıştırmadan görür; tarayıcıda React aynı HTML'i devralır (hydrate). Cloudflare Pages
 `/lazer-kesim` adresini `lazer-kesim.html` dosyasından sunar. Bilinmeyen adresler `404.html`
 (noindex) sayfasını 404 durum koduyla döndürür.
+
+`public/_redirects` eski adresleri (sonu `/` ile biten WordPress adresleri, eski görsel adları) 301 ile
+yönlendirir. `public/_headers` önbellek ve güvenlik başlıklarını ayarlar: içerik hash'li derleme
+dosyaları `/static` altında 1 yıl, `public/assets` altındaki görsel ve videolar 30 gün önbellekte
+tutulur. Bu yüzden bir görseli değiştirirken dosya adını da değiştirin.
 
 Sayfa başlıkları ve açıklamaları `src/seo.js` dosyasındadır. Yeni bir sayfa eklerken oraya ve
 `public/sitemap.xml` dosyasına da ekleyin.

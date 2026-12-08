@@ -558,6 +558,41 @@ button {
   color: #1f2937;
 }
 
+.intro__content p a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.intro__content .intro__subtitle {
+  margin-bottom: 14px;
+  font-size: 19px;
+}
+
+.why-list {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.why-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+.why-list svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--accent);
+}
+
 .intro__media video {
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -576,7 +611,7 @@ button {
 .home-cta__overlay {
   position: absolute;
   inset: 0;
-  background: url('/assets/images/fiber-lazer-kesim-makinesi.jpg') center / cover no-repeat;
+  background: url('/assets/images/fiber-lazer-kesim-makinesi.webp') center / cover no-repeat;
   opacity: 0.08;
 }
 
@@ -871,6 +906,71 @@ button {
 
 .service-content__closing {
   margin-top: 24px;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 10px 14px;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.spec-table th {
+  width: 34%;
+  background: #f1f5f9;
+  color: var(--heading);
+  font-weight: 600;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.breadcrumb a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.service-content__cta {
+  margin-top: 6px;
+}
+
+.related-services ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.related-services a {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid var(--primary);
+  border-radius: 5px;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.related-services a:hover {
+  background: var(--primary);
+  color: var(--white);
 }
 
 /* Sidebar */

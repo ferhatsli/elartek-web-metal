@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { homeServices } from '../data/site'
+import { homeServices, imageSizes, whyUs } from '../data/site'
 import Icon from '../components/Icon'
 
 // The "Bilgi Alın" button is baked into each slide's artwork. `ctaBox` is that button's
@@ -9,20 +9,21 @@ const slides = [
   {
     type: 'video',
     src: '/assets/video/hero-laser.mp4',
-    poster: '/assets/images/hero-laser-poster.jpg',
+    mobileSrc: '/assets/video/hero-laser-mobile.mp4',
+    poster: '/assets/images/hero-laser-poster.webp',
     cta: { to: '/lazer-kesim', label: 'Lazer kesim hakkında bilgi alın' },
     ctaBox: [0.0406, 0.5958, 0.1667, 0.0677],
   },
   {
     type: 'image',
-    src: '/assets/images/hero-welding.jpg',
+    src: '/assets/images/hero-welding.webp',
     alt: 'Metal parça üzerinde kaynak işlemi',
     cta: { to: '/kaynak', label: 'Kaynak hizmetleri hakkında bilgi alın' },
     ctaBox: [0.051, 0.674, 0.1672, 0.0677],
   },
   {
     type: 'image',
-    src: '/assets/images/hero-bending.jpg',
+    src: '/assets/images/hero-bending.webp',
     alt: 'CNC abkant pres ile sac büküm',
     cta: { to: '/sac-kesim-bukum', label: 'Abkant büküm hakkında bilgi alın' },
     ctaBox: [0.051, 0.674, 0.1672, 0.0677],
@@ -95,15 +96,17 @@ function HeroSlider() {
           {slide.type === 'video' ? (
             <video
               className="hero__media"
-              src={slide.src}
               poster={slide.poster}
               autoPlay
               muted
               loop
               playsInline
-            />
+            >
+              <source src={slide.mobileSrc} type="video/mp4" media="(max-width: 768px)" />
+              <source src={slide.src} type="video/mp4" />
+            </video>
           ) : (
-            <img className="hero__media" src={slide.src} alt={slide.alt} />
+            <img className="hero__media" src={slide.src} alt={slide.alt} loading={index === 0 ? undefined : 'lazy'} />
           )}
           {placeBox(slide.ctaBox) && (
             <Link
@@ -140,7 +143,13 @@ export default function Home() {
                 <div className="service-card__title">{service.title}</div>
               </div>
               <div className="service-card__image">
-                <img src={service.image} alt={`${service.title} hizmeti`} loading="lazy" />
+                <img
+                  src={service.image}
+                  alt={`${service.title} hizmeti`}
+                  width={imageSizes[service.image]?.[0]}
+                  height={imageSizes[service.image]?.[1]}
+                  loading="lazy"
+                />
               </div>
             </Link>
           ))}
@@ -153,10 +162,22 @@ export default function Home() {
             <span className="eyebrow">Elartek Metal</span>
             <h1>Lazer Kesim, Büküm, Kaynak</h1>
             <p>
-              Lazer kesim hizmetlerimizde, en karmaşık ve detaylı projelerde dahi yüksek hassasiyetle çalışarak
-              beklentilerinizi karşılıyoruz. Çelik, paslanmaz çelik, alüminyum ve daha birçok malzeme üzerinde
-              gerçekleştirdiğimiz kesim işlemlerinde, hem hızlı hem de ekonomik çözümler sunuyoruz.
+              Elartek Metal olarak Esenyurt / İstanbul’daki atölyemizde{' '}
+              <Link to="/lazer-kesim">fiber lazer kesim</Link>,{' '}
+              <Link to="/sac-kesim-bukum">CNC sac kesim ve abkant büküm</Link>, <Link to="/kaynak">kaynak</Link> ve{' '}
+              <Link to="/giyotin">giyotin kesim</Link> hizmetleri sunuyoruz. Çelik, paslanmaz çelik, alüminyum ve
+              daha birçok malzemede tekil parçadan seri üretime kadar projelerinizi yüksek hassasiyetle, hızlı ve
+              ekonomik şekilde tamamlıyoruz.
             </p>
+            <h2 className="intro__subtitle">Neden Elartek Metal?</h2>
+            <ul className="why-list">
+              {whyUs.map((item) => (
+                <li key={item}>
+                  <Icon name="check" size={16} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
             <Link to="/hakkimizda" className="btn btn--primary">
               <span>Hakkımızda</span>
               <Icon name="arrow-right" size={15} />

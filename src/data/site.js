@@ -18,7 +18,7 @@ export const navLinks = [
   { label: 'Sac Kesim Büküm', to: '/sac-kesim-bukum' },
   { label: 'Kaynak', to: '/kaynak' },
   { label: 'Giyotin', to: '/giyotin' },
-  { label: 'Makinalar', to: '/makina-parkurumuz' },
+  { label: 'Makineler', to: '/makina-parkurumuz' },
   { label: 'Hakkımızda', to: '/hakkimizda' },
   { label: 'İletişim', to: '/iletisim' },
 ]
@@ -30,32 +30,54 @@ export const footerServices = [
   { label: 'Sac Kesim Büküm', to: '/sac-kesim-bukum' },
   { label: 'Giyotin', to: '/giyotin' },
   { label: 'Kaynak', to: '/kaynak' },
-  { label: 'Makina Parkurumuz', to: '/makina-parkurumuz' },
+  { label: 'Makine Parkurumuz', to: '/makina-parkurumuz' },
   { label: 'İletişim', to: '/iletisim' },
 ]
 
 export const footerMenu = [
-  { label: 'Makina Parkurumuz', to: '/makina-parkurumuz' },
+  { label: 'Makine Parkurumuz', to: '/makina-parkurumuz' },
   { label: 'Sac Kesim Büküm', to: '/sac-kesim-bukum' },
   { label: 'Lazer Kesim', to: '/lazer-kesim' },
   { label: 'Giyotin', to: '/giyotin' },
   { label: 'Kaynak', to: '/kaynak' },
 ]
 
+// Intrinsic sizes of the service photos (width, height), for <img width/height>.
+export const imageSizes = {
+  '/assets/images/lazer-kesim.webp': [1200, 1200],
+  '/assets/images/sac-kesim-bukum.webp': [1200, 1200],
+  '/assets/images/kaynak-isleri.webp': [1200, 1200],
+  '/assets/images/giyotin-kesim.webp': [1920, 1082],
+}
+
 export const homeServices = [
-  { title: 'Lazer Kesim', to: '/lazer-kesim', image: '/assets/images/lazer-kesim.jpg' },
-  { title: 'Abkant Büküm', to: '/sac-kesim-bukum', image: '/assets/images/sac-kesim-bukum.jpg' },
-  { title: 'Kaynak İşleri', to: '/kaynak', image: '/assets/images/kaynak-isleri.jpg' },
-  { title: 'Giyotin Kesim', to: '/giyotin', image: '/assets/images/giyotin-kesim.jpg' },
+  { title: 'Lazer Kesim', to: '/lazer-kesim', image: '/assets/images/lazer-kesim.webp' },
+  { title: 'Abkant Büküm', to: '/sac-kesim-bukum', image: '/assets/images/sac-kesim-bukum.webp' },
+  { title: 'Kaynak İşleri', to: '/kaynak', image: '/assets/images/kaynak-isleri.webp' },
+  { title: 'Giyotin Kesim', to: '/giyotin', image: '/assets/images/giyotin-kesim.webp' },
+]
+
+export const whyUs = [
+  '6 kW FLY fiber lazer ile 30 mm’ye kadar metal kesim',
+  'DURMAZLAR abkant tezgâhlarında hassas sac büküm',
+  'Kesim, büküm, kaynak ve montaj tek çatı altında',
+  'Esenyurt / İstanbul’da kolay ulaşılabilir atölye',
 ]
 
 export const servicePages = {
   'lazer-kesim': {
     path: '/lazer-kesim',
     heroTitle: 'Lazer Kesim',
-    image: '/assets/images/lazer-kesim.jpg',
+    image: '/assets/images/lazer-kesim.webp',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
     heading: 'CNC Fiber Lazer Kesim Hizmeti',
+    // TODO(teknik bilgi): tabla ölçüsü, malzemeye göre azami kalınlık, kesim toleransı, kabul edilen dosya formatları
+    specs: [
+      ['Makine', '6 kW FLY fiber lazer kesim makinesi'],
+      ['Kesim kalınlığı', '30 mm’ye kadar'],
+      ['Malzemeler', 'Çelik, paslanmaz çelik, alüminyum ve diğer metal alaşımları'],
+      ['Üretim', 'Tekil parçadan seri üretime'],
+    ],
     imageAlt: 'Fiber lazer kesim makinesinde metal sac kesimi',
     intro:
       'Lazer kesim, modern üretim süreçlerinin vazgeçilmez bir parçası olarak, yüksek hassasiyet ve kalite gerektiren işler için ideal bir çözümdür. Firmamız, lazer kesim hizmetleriyle, en karmaşık ve detaylı projelerde dahi mükemmel sonuçlar elde etmenize yardımcı olur.',
@@ -105,9 +127,16 @@ export const servicePages = {
   'sac-kesim-bukum': {
     path: '/sac-kesim-bukum',
     heroTitle: 'CNC Sac Kesim ve Büküm',
-    image: '/assets/images/sac-kesim-bukum.jpg',
+    image: '/assets/images/sac-kesim-bukum.webp',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
     heading: 'İstanbul’da CNC Sac Kesim ve Abkant Büküm',
+    // TODO(teknik bilgi): abkant tonajı, azami büküm boyu, büküm toleransı
+    specs: [
+      ['Büküm makineleri', 'DURMAZLAR CNC abkant tezgâhları'],
+      ['Kesim', 'Fiber lazer ve giyotin kesim'],
+      ['Malzemeler', 'Çelik, paslanmaz çelik, alüminyum'],
+      ['Hassasiyet', 'Malzemeye özgü ‘k’ faktörüne göre hesaplanan büküm'],
+    ],
     imageAlt: 'Abkant büküm tezgâhında sac büküm işlemi',
     intro:
       'Sac kesim ve büküm hizmetlerimiz, endüstriyel üretimden mimariye kadar geniş bir yelpazede çözüm sunarak, projelerinize değer katmayı amaçlar. Modern teknolojilerle donatılmış tesisimizde, yüksek hassasiyet ve kalite standartlarında üretim gerçekleştiriyoruz.',
@@ -172,9 +201,15 @@ export const servicePages = {
   kaynak: {
     path: '/kaynak',
     heroTitle: 'Kaynak İşleri',
-    image: '/assets/images/kaynak-isleri.jpg',
+    image: '/assets/images/kaynak-isleri.webp',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
     heading: 'MIG, TIG, Gaz Altı ve Argon Kaynak Hizmetleri',
+    specs: [
+      ['Kaynak yöntemleri', 'MIG, TIG (argon), gaz altı, ark ve punta kaynak'],
+      ['Malzemeler', 'Çelik, paslanmaz çelik, alüminyum'],
+      ['Uygulama', 'Teknik resimdeki kaynak direktiflerine uygun imalat'],
+      ['Ek hizmet', 'Kaynak sonrası montaj, mamul veya yarı mamul teslim'],
+    ],
     imageAlt: 'Metal konstrüksiyon üzerinde kaynak işçiliği',
     intro:
       'Firmamız, kaynak işlemleri konusunda uzmanlaşmış bir ekip ve modern teknolojilerle, projelerinizin dayanıklılık, estetik ve fonksiyonellik gereksinimlerini karşılamayı hedeflemektedir. Çelik, paslanmaz çelik, alüminyum ve diğer metal malzemelerde yüksek kaliteli kaynak çözümleri sunarak sektörde fark yaratıyoruz.',
@@ -226,9 +261,15 @@ export const servicePages = {
   giyotin: {
     path: '/giyotin',
     heroTitle: 'Giyotin Kesim',
-    image: '/assets/images/giyotin-kesim.jpg',
+    image: '/assets/images/giyotin-kesim.webp',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
     heading: 'Hassas Giyotin Sac Kesim Hizmeti',
+    // TODO(teknik bilgi): giyotin makas kesim boyu ve azami kalınlık
+    specs: [
+      ['Malzemeler', 'Çelik, paslanmaz çelik, alüminyum sac levhalar'],
+      ['Ölçüler', 'Farklı kalınlık ve ölçülerde düz kesim'],
+      ['Üretim', 'Küçük partilerden seri üretime'],
+    ],
     imageAlt: 'Giyotin makas ile sac levha kesimi',
     intro:
       'Giyotin kesim hizmetimiz, metal işleme süreçlerinde hız ve hassasiyet gerektiren projeler için mükemmel bir çözümdür. Modern giyotin kesim makinelerimizle, farklı kalınlık ve ölçülerdeki metal levhaları en doğru şekilde keserek projelerinize uygun hale getiriyoruz.',
@@ -284,6 +325,16 @@ export const servicePages = {
 
 export const aboutParagraphs = [
   [
+    { text: 'Eski adıyla ', strong: false },
+    { text: '3A Lazer', strong: true },
+    { text: ' olarak bilinen firmamız, Elartek iştiraki olarak ', strong: false },
+    { text: 'Elartek Metal', strong: true },
+    {
+      text: ' adıyla Esenyurt / İstanbul’daki atölyemizde lazer kesim, abkant büküm, kaynak ve giyotin kesim hizmeti vermeye devam etmektedir.',
+      strong: false,
+    },
+  ],
+  [
     { text: 'Firmamız, ', strong: false },
     { text: 'lazer kesim', strong: true },
     { text: ' ve ', strong: false },
@@ -323,14 +374,14 @@ export const aboutParagraphs = [
 export const workshops = [
   {
     title: 'Lazer Kesim Atölyesi',
-    lines: ['30 mm e kadar ki tüm ölçülerde, çeşitli alaşımlarda', 'sorunsuz metal kesim kabiliyeti.'],
+    lines: ['30 mm’ye kadar tüm ölçülerde, çeşitli alaşımlarda', 'sorunsuz metal kesim kabiliyeti.'],
     strong: '6 kW FLY Lazer',
   },
   {
     title: 'Kaynak Atölyesi',
     lines: [
       'Bünyemizde bulunan punta, gaz altı ve argon kaynaklarıyla',
-      'teknik resimlerde ki kaynak direktiflerine uygun',
+      'teknik resimlerdeki kaynak direktiflerine uygun',
       'operasyon yapılabilmektedir.',
     ],
     strong: '',
@@ -340,12 +391,12 @@ export const workshops = [
     lines: [
       "Tüm hassas ölçülerde ve mevcut ‘k’ faktörlerine sadık kalınarak hedeflenen büküm hassasiyeti titizlikle yakalanabilmektedir.",
     ],
-    strong: 'DURMAZLAR  Abkant tezgahları',
+    strong: 'DURMAZLAR abkant tezgâhları',
   },
   {
     title: 'Montaj Atölyesi',
     lines: [
-      'Müşterilerimizin talebi doğrultusunda projelerinin ilgili kısımlarının montajı, uzman kadrolarımızca yapılmaktadır. Müşterilerimize talepleri doğrultusunda; isterlerse mamül, isterlerse yarı mamül olacak şekilde ürün hizmeti sunabilmekteyiz.',
+      'Müşterilerimizin talebi doğrultusunda projelerinin ilgili kısımlarının montajı, uzman kadrolarımızca yapılmaktadır. Müşterilerimize talepleri doğrultusunda; isterlerse mamul, isterlerse yarı mamul olacak şekilde ürün hizmeti sunabilmekteyiz.',
     ],
     strong: '',
   },

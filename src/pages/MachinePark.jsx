@@ -4,12 +4,12 @@ import { workshops } from '../data/site'
 export default function MachinePark() {
   return (
     <div className="page machine-page">
-      <PageBanner title="Makina Parkurumuz" anchor="makina-parkurumuz-icerik" />
+      <PageBanner title="Makine Parkurumuz" anchor="makina-parkurumuz-icerik" />
 
       <div className="container machine-content" id="makina-parkurumuz-icerik">
         <div className="machine-hero">
           <img
-            src="/assets/images/fiber-lazer-kesim-makinesi.jpg"
+            src="/assets/images/fiber-lazer-kesim-makinesi.webp"
             alt="6 kW FLY Lazer kesim makinesi"
             width="780"
             height="312"

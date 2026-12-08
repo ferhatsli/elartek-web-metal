@@ -36,6 +36,21 @@ function breadcrumbJsonLd(url, name) {
   return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
 }
 
+function serviceJsonLd(meta) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: meta.breadcrumb,
+    serviceType: meta.serviceType,
+    description: meta.description,
+    url: meta.canonical,
+    image: `${SITE_URL}${meta.image}`,
+    areaServed: { '@type': 'City', name: 'İstanbul' },
+    provider: { '@id': `${SITE_URL}/#business` },
+  }
+  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
+}
+
 function buildPage(url) {
   const meta = getPageMeta(url)
   const image = `${SITE_URL}${meta.image}`
@@ -60,6 +75,17 @@ function buildPage(url) {
 
   if (meta.breadcrumb && meta.canonical) {
     html = html.replace('</head>', `  ${breadcrumbJsonLd(meta.canonical, meta.breadcrumb)}\n  </head>`)
+  }
+  if (meta.serviceType && meta.canonical) {
+    html = html.replace('</head>', `  ${serviceJsonLd(meta)}\n  </head>`)
+  }
+
+  // The home page's first slide (video poster) is the largest element on load: fetch it first.
+  if (url === '/') {
+    html = html.replace(
+      '</head>',
+      '  <link rel="preload" as="image" href="/assets/images/hero-laser-poster.webp" fetchpriority="high" />\n  </head>',
+    )
   }
 
   const appHtml = render(url)
