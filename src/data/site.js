@@ -43,19 +43,20 @@ export const footerMenu = [
 ]
 
 export const homeServices = [
-  { title: 'Lazer Kesim', to: '/lazer-kesim', image: '/assets/images/lazer.jpg' },
-  { title: 'Abkant Büküm', to: '/sac-kesim-bukum', image: '/assets/images/sac.jpg' },
-  { title: 'Kaynak İşleri', to: '/kaynak', image: '/assets/images/kayna.jpg' },
-  { title: 'Giyotin Kesim', to: '/giyotin', image: '/assets/images/1-5.jpg' },
+  { title: 'Lazer Kesim', to: '/lazer-kesim', image: '/assets/images/lazer-kesim.jpg' },
+  { title: 'Abkant Büküm', to: '/sac-kesim-bukum', image: '/assets/images/sac-kesim-bukum.jpg' },
+  { title: 'Kaynak İşleri', to: '/kaynak', image: '/assets/images/kaynak-isleri.jpg' },
+  { title: 'Giyotin Kesim', to: '/giyotin', image: '/assets/images/giyotin-kesim.jpg' },
 ]
 
 export const servicePages = {
   'lazer-kesim': {
     path: '/lazer-kesim',
     heroTitle: 'Lazer Kesim',
-    image: '/assets/images/lazer.jpg',
+    image: '/assets/images/lazer-kesim.jpg',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
-    heading: 'Lazer Kesim - CNC ve Plazma',
+    heading: 'CNC Fiber Lazer Kesim Hizmeti',
+    imageAlt: 'Fiber lazer kesim makinesinde metal sac kesimi',
     intro:
       'Lazer kesim, modern üretim süreçlerinin vazgeçilmez bir parçası olarak, yüksek hassasiyet ve kalite gerektiren işler için ideal bir çözümdür. Firmamız, lazer kesim hizmetleriyle, en karmaşık ve detaylı projelerde dahi mükemmel sonuçlar elde etmenize yardımcı olur.',
     sections: [
@@ -104,9 +105,10 @@ export const servicePages = {
   'sac-kesim-bukum': {
     path: '/sac-kesim-bukum',
     heroTitle: 'CNC Sac Kesim ve Büküm',
-    image: '/assets/images/sac.jpg',
+    image: '/assets/images/sac-kesim-bukum.jpg',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
-    heading: 'CNC Sac Kesim ve Büküm',
+    heading: 'İstanbul’da CNC Sac Kesim ve Abkant Büküm',
+    imageAlt: 'Abkant büküm tezgâhında sac büküm işlemi',
     intro:
       'Sac kesim ve büküm hizmetlerimiz, endüstriyel üretimden mimariye kadar geniş bir yelpazede çözüm sunarak, projelerinize değer katmayı amaçlar. Modern teknolojilerle donatılmış tesisimizde, yüksek hassasiyet ve kalite standartlarında üretim gerçekleştiriyoruz.',
     sections: [
@@ -170,8 +172,10 @@ export const servicePages = {
   kaynak: {
     path: '/kaynak',
     heroTitle: 'Kaynak İşleri',
-    image: '/assets/images/kayna.jpg',
+    image: '/assets/images/kaynak-isleri.jpg',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
+    heading: 'MIG, TIG, Gaz Altı ve Argon Kaynak Hizmetleri',
+    imageAlt: 'Metal konstrüksiyon üzerinde kaynak işçiliği',
     intro:
       'Firmamız, kaynak işlemleri konusunda uzmanlaşmış bir ekip ve modern teknolojilerle, projelerinizin dayanıklılık, estetik ve fonksiyonellik gereksinimlerini karşılamayı hedeflemektedir. Çelik, paslanmaz çelik, alüminyum ve diğer metal malzemelerde yüksek kaliteli kaynak çözümleri sunarak sektörde fark yaratıyoruz.',
     sections: [
@@ -222,9 +226,10 @@ export const servicePages = {
   giyotin: {
     path: '/giyotin',
     heroTitle: 'Giyotin Kesim',
-    image: '/assets/images/1-5.jpg',
+    image: '/assets/images/giyotin-kesim.jpg',
     sidebarTitle: 'Lazer, Abkant, Kaynak',
-    heading: 'Giyotin Kesim',
+    heading: 'Hassas Giyotin Sac Kesim Hizmeti',
+    imageAlt: 'Giyotin makas ile sac levha kesimi',
     intro:
       'Giyotin kesim hizmetimiz, metal işleme süreçlerinde hız ve hassasiyet gerektiren projeler için mükemmel bir çözümdür. Modern giyotin kesim makinelerimizle, farklı kalınlık ve ölçülerdeki metal levhaları en doğru şekilde keserek projelerinize uygun hale getiriyoruz.',
     sections: [

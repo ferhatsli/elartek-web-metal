@@ -524,7 +524,7 @@ button {
   clip-path: polygon(0 0, 100% 0, 76% 100%, 0 100%);
 }
 
-.service-card__content h3 {
+.service-card__title {
   max-width: 120px;
   color: var(--white);
   font-size: 22px;
@@ -576,7 +576,7 @@ button {
 .home-cta__overlay {
   position: absolute;
   inset: 0;
-  background: url('/assets/images/bescutter.jpg') center / cover no-repeat;
+  background: url('/assets/images/fiber-lazer-kesim-makinesi.jpg') center / cover no-repeat;
   opacity: 0.08;
 }
 
@@ -638,8 +638,9 @@ button {
   padding-bottom: 50px;
 }
 
-.footer-col h2 {
+.footer-col__title {
   margin-bottom: 20px;
+  line-height: 1.25;
   color: var(--white);
   font-size: 16px;
   font-weight: 600;
@@ -880,6 +881,7 @@ button {
 
 .service-sidebar__title {
   margin-bottom: 12px;
+  line-height: 1.25;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -1078,7 +1080,11 @@ button {
 
 /* ---------------------------- Machine park ---------------------------- */
 .machine-page {
-  padding: 40px 0 70px;
+  padding: 0 0 70px;
+}
+
+.machine-content {
+  padding-top: 40px;
 }
 
 .machine-hero img {
@@ -1367,7 +1373,7 @@ button {
     height: 110px;
   }
 
-  .service-card__content h3 {
+  .service-card__title {
     font-size: 20px;
   }
 
@@ -1456,7 +1462,7 @@ button {
     min-height: 300px;
   }
 
-  .machine-page {
+  .machine-content {
     padding-top: 30px;
   }
 

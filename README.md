@@ -49,8 +49,15 @@ Site Cloudflare Pages üzerinde `https://elartekmetal.com` adresinde yayınlanı
 - Çıktı klasörü: `dist`
 - Node sürümü: `.node-version` dosyasından okunur (22)
 
-Projede `404.html` olmadığı için Cloudflare Pages tüm bilinmeyen yolları `index.html`
-dosyasına yönlendirir (SPA modu); ayrıca rewrite kuralı gerekmez.
+`npm run build`, Vite derlemesinden sonra `scripts/prerender.mjs` ile her sayfayı statik HTML
+olarak üretir (`dist/index.html`, `dist/lazer-kesim.html` ...). Böylece arama motorları ve link
+önizlemeleri her sayfanın kendi başlığını, açıklamasını, canonical adresini ve içeriğini JavaScript
+çalıştırmadan görür; tarayıcıda React aynı HTML'i devralır (hydrate). Cloudflare Pages
+`/lazer-kesim` adresini `lazer-kesim.html` dosyasından sunar. Bilinmeyen adresler `404.html`
+(noindex) sayfasını 404 durum koduyla döndürür.
+
+Sayfa başlıkları ve açıklamaları `src/seo.js` dosyasındadır. Yeni bir sayfa eklerken oraya ve
+`public/sitemap.xml` dosyasına da ekleyin.
 
 Cloudflare Pages tek dosya için 25 MiB sınırı uygular. `public/` altına eklenen video ve
 görseller bu sınırın altında tutulmalıdır (videolar 1920 px genişlik, H.264, `faststart`).

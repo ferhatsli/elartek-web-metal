@@ -8,67 +8,44 @@ import Contact from './pages/Contact'
 import MachinePark from './pages/MachinePark'
 import ServicePage from './pages/ServicePage'
 import { servicePages } from './data/site'
+import { SITE_URL, getPageMeta } from './seo'
 
-const SITE_URL = 'https://elartekmetal.com'
-
-const pageMeta = {
-  '/': {
-    title: 'Elartek Metal – Lazer Kesim, Abkant Büküm',
-    description:
-      "Elartek Metal – Esenyurt / İstanbul'da yüksek hassasiyetli fiber lazer kesim, CNC abkant büküm, sac kesim, kaynak ve giyotin kesim hizmetleri..",
-  },
-  '/hakkimizda': {
-    title: 'Hakkımızda – Elartek Metal',
-    description:
-      'Elartek Metal hakkında: lazer kesim, abkant büküm, sac işleme ve kaynak alanındaki üretim tesisimiz ve kalite yaklaşımımız.',
-  },
-  '/iletisim': {
-    title: 'İletişim – Elartek Metal',
-    description:
-      'Elartek Metal iletişim bilgileri: 0532 300 34 22, metal@elartek.com, Akçaburgaz Mah. Esenyurt / İstanbul adres ve harita konumu.',
-  },
-  '/makina-parkurumuz': {
-    title: 'Makina Parkurumuz – Elartek Metal',
-    description:
-      '6 kW FLY Lazer kesim, DURMAZLAR abkant büküm, punta, gaz altı ve argon kaynak ile montaj atölyelerimiz.',
-  },
-  ...Object.fromEntries(
-    Object.values(servicePages).map((page) => [
-      page.path,
-      {
-        title: `${page.heroTitle} – Elartek Metal`,
-        description: page.intro.slice(0, 160),
-      },
-    ]),
-  ),
+function setMeta(selector, attr, value) {
+  const el = document.querySelector(selector)
+  if (el) el.setAttribute(attr, value)
 }
 
 function PageMeta() {
   const { pathname } = useLocation()
 
   useEffect(() => {
-    const meta = pageMeta[pathname] ?? {
-      title: 'Sayfa Bulunamadı – Elartek Metal',
-      description: 'Aradığınız sayfa bulunamadı. Elartek Metal anasayfasına dönebilirsiniz.',
-    }
+    const meta = getPageMeta(pathname)
+    const image = `${SITE_URL}${meta.image}`
 
     document.title = meta.title
+    setMeta('meta[name="description"]', 'content', meta.description)
+    setMeta('meta[property="og:title"]', 'content', meta.title)
+    setMeta('meta[property="og:description"]', 'content', meta.description)
+    setMeta('meta[property="og:image"]', 'content', image)
+    setMeta('meta[name="twitter:title"]', 'content', meta.title)
+    setMeta('meta[name="twitter:description"]', 'content', meta.description)
+    setMeta('meta[name="twitter:image"]', 'content', image)
+    setMeta('meta[name="robots"]', 'content', meta.noindex ? 'noindex, follow' : 'index, follow')
 
-    const descEl = document.querySelector('meta[name="description"]')
-    if (descEl) descEl.setAttribute('content', meta.description)
-
-    const ogTitle = document.querySelector('meta[property="og:title"]')
-    if (ogTitle) ogTitle.setAttribute('content', meta.title)
-
-    const ogDesc = document.querySelector('meta[property="og:description"]')
-    if (ogDesc) ogDesc.setAttribute('content', meta.description)
-
-    const canonicalUrl = `${SITE_URL}${pathname === '/' ? '/' : pathname}`
+    // A missing page has no canonical address; every real page points at itself.
     const canonicalEl = document.querySelector('link[rel="canonical"]')
-    if (canonicalEl) canonicalEl.setAttribute('href', canonicalUrl)
-
-    const ogUrl = document.querySelector('meta[property="og:url"]')
-    if (ogUrl) ogUrl.setAttribute('content', canonicalUrl)
+    if (meta.canonical) {
+      if (canonicalEl) canonicalEl.setAttribute('href', meta.canonical)
+      else {
+        const link = document.createElement('link')
+        link.rel = 'canonical'
+        link.href = meta.canonical
+        document.head.appendChild(link)
+      }
+    } else if (canonicalEl) {
+      canonicalEl.remove()
+    }
+    setMeta('meta[property="og:url"]', 'content', meta.canonical ?? `${SITE_URL}${pathname}`)
   }, [pathname])
 
   return null
@@ -85,9 +62,9 @@ function NotFound() {
   )
 }
 
-export default function App() {
+export function AppRoutes() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <PageMeta />
       <Routes>
@@ -102,6 +79,14 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
+    </>
+  )
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRoutes />
     </BrowserRouter>
   )
 }

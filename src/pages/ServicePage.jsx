@@ -8,7 +8,7 @@ export default function ServicePage({ page }) {
       <div className="container service-layout">
         <article className="service-content">
           <div className="service-hero">
-            <img src={page.image} alt={page.heroTitle} />
+            <img src={page.image} alt={page.imageAlt ?? page.heroTitle} />
             <div className="service-hero__shade" />
             <h1>{page.heroTitle}</h1>
           </div>
@@ -37,7 +37,7 @@ export default function ServicePage({ page }) {
 
         <aside className="service-sidebar">
           <div className="service-sidebar__inner">
-            <h2 className="service-sidebar__title">{page.sidebarTitle}</h2>
+            <div className="service-sidebar__title">{page.sidebarTitle}</div>
             <nav className="sidebar-menu" aria-label="Sayfa menüsü">
               {footerServices.map((link) => (
                 <NavLink

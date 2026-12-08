@@ -16,12 +16,14 @@ const slides = [
   {
     type: 'image',
     src: '/assets/images/hero-welding.jpg',
+    alt: 'Metal parça üzerinde kaynak işlemi',
     cta: { to: '/kaynak', label: 'Kaynak hizmetleri hakkında bilgi alın' },
     ctaBox: [0.051, 0.674, 0.1672, 0.0677],
   },
   {
     type: 'image',
     src: '/assets/images/hero-bending.jpg',
+    alt: 'CNC abkant pres ile sac büküm',
     cta: { to: '/sac-kesim-bukum', label: 'Abkant büküm hakkında bilgi alın' },
     ctaBox: [0.051, 0.674, 0.1672, 0.0677],
   },
@@ -101,7 +103,7 @@ function HeroSlider() {
               playsInline
             />
           ) : (
-            <img className="hero__media" src={slide.src} alt="" />
+            <img className="hero__media" src={slide.src} alt={slide.alt} />
           )}
           {placeBox(slide.ctaBox) && (
             <Link
@@ -135,10 +137,10 @@ export default function Home() {
           {homeServices.map((service) => (
             <Link key={service.to} to={service.to} className="service-card">
               <div className="service-card__content">
-                <h3>{service.title}</h3>
+                <div className="service-card__title">{service.title}</div>
               </div>
               <div className="service-card__image">
-                <img src={service.image} alt={service.title} loading="lazy" />
+                <img src={service.image} alt={`${service.title} hizmeti`} loading="lazy" />
               </div>
             </Link>
           ))}
@@ -181,7 +183,7 @@ export default function Home() {
           <h2 className="home-cta__title">
             <span className="home-cta__highlight">Lazer Kesim ve Büküm</span>
           </h2>
-          <h2 className="home-cta__subtitle">Yüksek Hız ve Hassasiyet</h2>
+          <div className="home-cta__subtitle">Yüksek Hız ve Hassasiyet</div>
           <p>Üretim zamanı ve fiyatlar için bize ulaşın.</p>
           <Link to="/iletisim" className="btn btn--light">
             İletişim

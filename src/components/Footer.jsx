@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-main">
         <div className="footer-col footer-col--about">
-          <h2>Elartek Metal Hakkında</h2>
+          <div className="footer-col__title">Elartek Metal Hakkında</div>
           <p>
             Firmamız, lazer kesim ve abkant büküm alanında yüksek hassasiyet ve kaliteyi ön planda tutarak,
             müşterilerine en iyi çözümleri sunmayı hedeflemektedir. Uzman ekibimiz ve modern teknolojik
@@ -26,7 +26,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-col footer-col--contact">
-          <h2>Hızlı İletişim</h2>
+          <div className="footer-col__title">Hızlı İletişim</div>
           <ul className="footer-contact">
             <li>
               <Icon name="phone" size={14} />
@@ -44,7 +44,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-col footer-col--links">
-          <h2>Hizmetlerimiz</h2>
+          <div className="footer-col__title">Hizmetlerimiz</div>
           <ul>
             {footerServices.map((link) => (
               <li key={link.label}>
@@ -55,7 +55,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-col footer-col--links">
-          <h2>Menü</h2>
+          <div className="footer-col__title">Menü</div>
           <ul>
             {footerMenu.map((link) => (
               <li key={link.label}>

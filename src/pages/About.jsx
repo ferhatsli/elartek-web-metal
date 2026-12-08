@@ -21,8 +21,8 @@ export default function About() {
           </div>
 
           <div className="about-images" aria-hidden="true">
-            <img className="about-images__one" src="/assets/images/lazer.jpg" alt="" loading="lazy" />
-            <img className="about-images__two" src="/assets/images/sac.jpg" alt="" loading="lazy" />
+            <img className="about-images__one" src="/assets/images/lazer-kesim.jpg" alt="" loading="lazy" />
+            <img className="about-images__two" src="/assets/images/sac-kesim-bukum.jpg" alt="" loading="lazy" />
           </div>
         </div>
       </section>
