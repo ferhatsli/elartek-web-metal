@@ -758,6 +758,48 @@ button {
   color: var(--accent);
 }
 
+.footer-social {
+  margin-top: 26px;
+}
+
+.footer-social__title {
+  margin-bottom: 14px;
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.footer-social .footer-social__list {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.85);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.footer-social__link:hover,
+.footer-social__link:focus-visible {
+  background: #0b1a38;
+  border-color: var(--white);
+  color: var(--white);
+  outline: none;
+}
+
 .footer-col--links li {
   margin-bottom: 5px;
   font-size: 14px;
