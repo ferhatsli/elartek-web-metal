@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
-import { company, footerMenu, footerServices } from '../data/site'
+import { company, footerMenu, footerServices, socialLinks } from '../data/site'
 import Icon from './Icon'
+import SocialIcon from './SocialIcon'
 
 export default function Footer() {
   return (
@@ -23,6 +24,26 @@ export default function Footer() {
             <img className="footer-brand__logo" src="/brand/elartek-logo-white.png" alt="Elartek" />
             <span className="footer-brand__metal">Metal</span>
           </a>
+
+          <div className="footer-social">
+            <h3 className="footer-social__title">Bizi Takip Edin</h3>
+            <ul className="footer-social__list">
+              {socialLinks.map((item) => (
+                <li key={item.name}>
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer-social__link"
+                    aria-label={`Elartek Mühendislik ${item.label}`}
+                    title={item.label}
+                  >
+                    <SocialIcon name={item.name} size={16} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
         <div className="footer-col footer-col--contact">

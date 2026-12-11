@@ -345,3 +345,9 @@ export const workshops = [
     strong: '',
   },
 ]
+
+export const socialLinks = [
+  { name: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/elartekmuhendislik/' },
+  { name: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@elartek_muhendislik' },
+  { name: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/elartek-muhendislik/' },
+]
